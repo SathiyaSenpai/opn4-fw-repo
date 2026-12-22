@@ -1,12 +1,13 @@
-Fastboot firmware update packages for OnePlus Nord 4
+Fastboot firmware update packages for OnePlus Nord 4 (`avalon`, CPH2661 and CPH2663) and OnePlus Ace 3V (`audi`, PJF110).
 
-For both CPH2661 and CPH2663
+Releases: https://github.com/SathiyaSenpai/opn4-fw-repo/releases
 
-latest release: https://github.com/anky894/opn4-fw-repo/releases/latest
+Extract the downloaded zip and run:
+* `install_images.sh` (Linux)
+* `install_images.bat` (Windows)
 
-Just extract the fastboot_firmware.zip and run,
-`install_images.sh` (linux) or
-`install_images.bat` (windows)
-on bootloader mode.
+while connected in bootloader mode.
 
-**NOTE**: Use only with custom roms.
+**NOTE:** Use only with custom ROMs.
+
+Credits to [anky894/opn4-fw-repo](https://github.com/anky894/opn4-fw-repo) and `@inferno0230` for the original workflow and installer scripts.
