@@ -8,6 +8,6 @@ Extract the downloaded zip and run:
 
 while connected in bootloader mode.
 
-**NOTE:** Use only with custom ROMs.
+**NOTE:** Use only with custom ROMs. Using it with stock OxygenOS or ColorOS can brick your device.
 
 Credits to [anky894/opn4-fw-repo](https://github.com/anky894/opn4-fw-repo) and `@inferno0230` for the original workflow and installer scripts.
